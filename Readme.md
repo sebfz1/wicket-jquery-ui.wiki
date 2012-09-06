@@ -1,6 +1,10 @@
 # wicket-jquery-ui
 **jQuery UI integration in Wicket 1.5.x &amp; Wicket 6.x**  
 
+- jQuery UI widgets `jquery-ui-core`
+- Kendo UI widgets `jquery-ui-kendo`
+- FullCalendar `jquery-ui-calendar`
+
 ## Getting started
 In order to get started using this API, you may download appropriate jar(s) or set a maven dependency.  
 
