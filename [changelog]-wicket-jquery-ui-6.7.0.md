@@ -1,6 +1,10 @@
 *This release has an important refactoring and should therefore be upgraded with caution!*
 
-Even the version is `6.7.0-SNAPSHOT`, it has been built upon `wicket-6.6.0` because the release of `wicket-6.7.0` has been postponed.
+## Backing libraries version
+* Wicket 6.7.0 (*)
+* jQuery UI 1.10.2
+
+_*Note:_ The Snapshot Release is currently built upon `wicket-6.6.0` because the release of `wicket-6.7.0` has been postponed...
 
 # Maven Artifacts/Versions changes
 ## New version numbering
