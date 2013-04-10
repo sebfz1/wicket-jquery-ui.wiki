@@ -1,5 +1,7 @@
-This release has an important refactoring and should therefore be upgraded with caution! See issue [#17](https://github.com/sebfz1/wicket-jquery-ui/issues/17) for details.  
-A single listener/component/behavior sample code file can found here:  
+This release has an important refactoring and should therefore be upgraded with caution!  
+See issue [#17](https://github.com/sebfz1/wicket-jquery-ui/issues/17) for details about the refactoring.  
+  
+A single component/behavior/listener sample code file can found here:  
 https://github.com/sebfz1/wicket-jquery-ui/blob/master/wicket-jquery-ui-samples/src/test/java/MyJQueryLabel.java
 
 ## Backing libraries version
@@ -24,6 +26,8 @@ In the same way, artifact names has changed:
 All artifacts now depends on `wicket-jquery-ui-core`
 
 # Changes
+As listeners are now in use (witch are interfaces), event methods (eg: `#onValueChanged`) has changed their visibility from `protected` to `public`.
+
 ## wicket-jquery-ui-core
 * There is a new `com.googlecode.wicket.jquery.core` package, you may have to reorganize your imports.
 * `JQueryBehavior#onConfigure(JQueryBehavior)` has been removed, because too confusing with `#onConfigure(Component)`
