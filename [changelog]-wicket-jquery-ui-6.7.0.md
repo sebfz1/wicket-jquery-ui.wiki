@@ -14,7 +14,7 @@ _*Note:_ The Snapshot Release is currently built upon `wicket-6.6.0` because the
 ## New version numbering
 Too avoid confusions, wicket-jquery-ui versions are now in sync with wicket versions:
 * wicket-jquery-ui-6.7.0 is built on top of wicket-6.7.0
-* wicket-jquery-ui-1.5.10 has not been migrated yet
+* wicket-jquery-ui-1.5.10 is built on top of wicket-1.5.10
 
 ## New artifact names
 In the same way, artifact names has changed:
