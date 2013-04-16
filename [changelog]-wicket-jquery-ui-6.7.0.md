@@ -8,13 +8,13 @@ https://github.com/sebfz1/wicket-jquery-ui/blob/master/wicket-jquery-ui-samples/
 * Wicket 6.7.0 (*)
 * jQuery UI 1.10.2
 
-_*Note:_ The Snapshot Release is currently built upon `wicket-6.6.0` because the release of `wicket-6.7.0` has been postponed...
+(*) The current snapshot release is built upon `wicket-6.6.0` because the release of `wicket-6.7.0` has been postponed...
 
 # Maven Artifacts/Versions changes
 ## New version numbering
 Too avoid confusions, wicket-jquery-ui versions are now in sync with wicket versions:
-* wicket-jquery-ui-6.7.0 is built on top of wicket-6.7.0
-* wicket-jquery-ui-1.5.10 is built on top of wicket-1.5.10
+* `wicket-jquery-ui-6.7.0` is built on top of `wicket-6.7.0`
+* `wicket-jquery-ui-1.5.10` is built on top of `wicket-1.5.10`
 
 ## New artifact names
 In the same way, artifact names has changed:
@@ -23,13 +23,13 @@ In the same way, artifact names has changed:
 * `jquery-ui-calendar` becomes `wicket-jquery-ui-calendar`
 * `jquery-ui-plugins` becomes `wicket-jquery-ui-plugins`
 
-All artifacts now depends on `wicket-jquery-ui-core`
+All artifacts now depends on a `wicket-jquery-ui-core`
 
 # Changes
-As listeners are now in use (witch are interfaces), event methods (eg: `#onValueChanged`) has changed their visibility from `protected` to `public`.
+As listeners are now in use (which are interfaces), event methods (eg: `#onValueChanged`) has changed their visibility from `protected` to `public`.
 
 ## wicket-jquery-ui-core
-* There is a new `com.googlecode.wicket.jquery.core` package, you may have to reorganize your imports.
+* There is a new `com.googlecode.wicket.jquery.core` package, you may reorganize your imports.
 * `JQueryBehavior#onConfigure(JQueryBehavior)` has been removed, because too confusing with `#onConfigure(Component)`
 * `onSelectionChanged(AjaxRequestTarget, Form<?>)` becomes `onSelectionChanged(AjaxRequestTarget)`
 * `onValueChanged(AjaxRequestTarget, Form<?>)` becomes `onValueChanged(AjaxRequestTarget)`
@@ -39,7 +39,7 @@ As listeners are now in use (witch are interfaces), event methods (eg: `#onValue
 * _new ctor:_ `DialogButton(String text, String icon)`
 * _new feature:_ `ComboBox`, the (inner) list width can be set by overriding `#getListWidth()`
 * _new feature:_ `DropDownList`, the (inner) list width can be set by overriding `#getListWidth()`
-* `SecuredButton` & `SecuredAjaxButton` icon can now be customized, using `#getIcon()`
+* `SecuredButton` & `SecuredAjaxButton` icon can now be customized, by overriding `#getIcon()`
 * `TabbedPanel#getTabs()` becomes `#getModelObject()`
 * `Droppable#onDrop(AjaxRequestTarget, Draggable<?>)` becomes `#onDrop(AjaxRequestTarget, Component)`
 * `AbstractMenuItem#getIconClass()` becomes `#getIcon()`
