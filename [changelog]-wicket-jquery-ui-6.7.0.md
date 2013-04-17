@@ -5,10 +5,8 @@ A single component/behavior/listener sample code file can found here:
 https://github.com/sebfz1/wicket-jquery-ui/blob/master/wicket-jquery-ui-samples/src/test/java/MyJQueryLabel.java
 
 ## Backing libraries version
-* Wicket 6.7.0 (*)
+* Wicket 6.7.0
 * jQuery UI 1.10.2
-
-(*) The current snapshot release is built upon `wicket-6.6.0` because the release of `wicket-6.7.0` has been postponed...
 
 # Maven Artifacts/Versions changes
 ## New version numbering
@@ -51,6 +49,7 @@ As listeners are now in use (which are interfaces), event methods (eg: `#onValue
 * `JQueryEffectContainer#onComplete(AjaxRequestTarget)` becomes `#onEffectComplete(AjaxRequestTarget)`
 
 ## wicket-jquery-ui-calendar
+The `fullcalendar.js` has been upgraded to `1.6.1`    
 The current view can now be retrieved through `#onDayClick`, `#onSelect` and `#onEventClick` (issue #29)
 * `#onSelect(AjaxRequestTarget, Date, Date, boolean)` becomes `#onSelect(AjaxRequestTarget, CalendarView, Date, Date, boolean)`
 * `#onDayClick(AjaxRequestTarget, Date)` becomes `#onDayClick(AjaxRequestTarget, CalendarView, Date)`
