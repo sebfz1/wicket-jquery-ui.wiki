@@ -13,9 +13,9 @@ public class MyApplication extends WebApplication
 
 	static class MyJQueryLibrarySettings extends JQueryLibrarySettings implements IKendoUILibrarySettings
 	{
-		private static ResourceReference THEME_CSS_RR = new CssResourceReference(...);
-		private static ResourceReference COMMON_CSS_RR = new CssResourceReference(...);
-		private static ResourceReference JAVASCRIPT_RR = new JavaScriptResourceReference(...);
+		private static ResourceReference THEME_CSS_RR = new CssResourceReference(/* ...*/);
+		private static ResourceReference COMMON_CSS_RR = new CssResourceReference(/* ... */);
+		private static ResourceReference JAVASCRIPT_RR = new JavaScriptResourceReference(/* ... */);
 
 		public ResourceReference getKendoUICommonStyleSheetReference()
 		{
