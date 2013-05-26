@@ -1,4 +1,4 @@
-## Customize Kendo UI Resource References
+#### Customize Kendo UI Resource References
 
 ```java
 public class MyApplication extends WebApplication
@@ -35,7 +35,7 @@ public class MyApplication extends WebApplication
 }
 ```
 
-## Customize FullCalendar Resource References
+#### Customize FullCalendar Resource References
 
 ```java
 public class MyApplication extends WebApplication
