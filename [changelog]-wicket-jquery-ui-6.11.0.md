@@ -1,0 +1,12 @@
+## Backing libraries version
+* upgraded to Wicket 6.11.0
+* upgraded to fullcalendar-1.6.4
+
+## wicket-jquery-ui
+* Added PositionBehavior
+* Updated DraggableBehavior, handling position and offset on drag-start and drag-stop; fixes #63
+* Updated DateTimePicker (NPE on calling setTimePickerEnabled(false) just after new DateTimePicker()); fixes #61
+
+## wicket-jquery-ui-calendar
+* Added allDay flag to `ICalendarListener#onDayClick`; fixes #55
+
