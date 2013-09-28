@@ -3,6 +3,8 @@
 * upgraded to `fullcalendar-1.6.4`
 
 ## wicket-jquery-ui
+**API BREAK** DraggableListener#onDragStart(AjaxRequestTarget) and #onDragStop(AjaxRequestTarget) changed to #onDragStart(AjaxRequestTarget, int, int) and #onDragStop(AjaxRequestTarget, int, int)
+
 * Added `PositionBehavior`
 * Updated `DraggableBehavior`, handling position and offset on drag-start and drag-stop; fixes #63
 * Updated `DateTimePicker` (NPE on calling `#setTimePickerEnabled(false)` just after `new DateTimePicker()`); fixes #61
