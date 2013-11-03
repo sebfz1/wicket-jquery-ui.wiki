@@ -5,7 +5,6 @@ Please go to [Pages](https://github.com/sebfz1/wicket-jquery-ui/wiki/_pages) tab
 
 #### wicket-jquery-ui
 * `DatePicker` using `Locale` (and `Globalize.js`)
-* `Tooltip` with `Panel` (using `ComponentRenderer`)
 * `Combobox` (using autocomplete) - http://jqueryui.com/autocomplete/#combobox
 * `issue #19`: Add Sortable functionality
 

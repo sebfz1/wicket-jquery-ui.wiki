@@ -1,19 +1,23 @@
 ## Backing libraries version
-todo
+* Upgraded to `wicket-6.12.0`
 
 ## wicket-jquery-ui
-* b10aff2 Enhanced Menu & ContextMenu
-* 83a92e5 Fixed ContextMenu (hiding, when several in a page)
-* 1209f2e Changed TabbedPanel signature
+* Added `CustomTooltipBehavior`
+* Changed `TabbedPanel` signature
+* Enhanced `Menu` & `ContextMenu`
+* Fixed `ContextMenu` (hiding, when several in a page)
 
 ## wicket-jquery-ui-calendar
-* 09a28c7 Calendar: renamed isViewDisplayEnabled to isViewRenderEnabled, onViewDisplay to onViewRender; #65
+* Calendar: renamed `isViewDisplayEnabled` to `isViewRenderEnabled`, `onViewDisplay` to `onViewRender`; #65
+* Calendar: Handling event-objects; fixes #51. 
+**Warning** `#isEditable` is now deprecated, will be removed in next version
 
 ## wicket-jquery-ui-plugins
-4da587c Added Superfish as Plugin - Thanks to JavaLuigi!
+* Added Superfish as Plugin - Thanks to JavaLuigi!
 
 ## wicket-kendo-ui
-* 014344d DataTable: Added IColumn#getFormat; fixes #71. **Warning**, generic T has been removed
-* ee8cbcb Added AjaxDatePicker, AjaxTimePicker & AjaxDateTimePicker; fixes #70
-* 7ae3019 Added Kendo UI's Console
+* Added Kendo UI's `Console`
+* Added `AjaxDatePicker`, `AjaxTimePicker` & `AjaxDateTimePicker`; fixes #70
+* DataTable: Added `IColumn#getFormat`; fixes #71.
+**API break**, generic `T` has been removed from `DataTable`
 
