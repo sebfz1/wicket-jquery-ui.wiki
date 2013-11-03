@@ -17,4 +17,3 @@ Please go to [Pages](https://github.com/sebfz1/wicket-jquery-ui/wiki/_pages) tab
 #### wicket-kendo-ui
 * Implement remaining Kendo UI components
 * KendoTable with remote data integration based on Kendos Grid
-* Add `SplitterBehavior` events - http://docs.kendoui.com/api/web/splitter#events-collapse
