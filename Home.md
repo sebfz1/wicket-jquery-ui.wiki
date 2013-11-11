@@ -6,7 +6,6 @@ Please go to [Pages](https://github.com/sebfz1/wicket-jquery-ui/wiki/_pages) tab
 #### wicket-jquery-ui
 * `DatePicker` using `Locale` (and `Globalize.js`)
 * `Combobox` (using autocomplete) - http://jqueryui.com/autocomplete/#combobox
-* `issue #19`: Add Sortable functionality
 
 #### wicket-jquery-ui-core
 * Add "replace component with animation" behavior - http://wicketinaction.com/2013/02/replace-components-with-animation
