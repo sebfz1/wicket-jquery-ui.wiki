@@ -4,7 +4,7 @@
 
 ## wicket-jquery-ui-core
 * Marked `Options#set` as final
-* `LabelPabel` ctor (generic '?')
+* LabelPabel: Update constructor with generic '?' (instead of String)
 * Marked `JQueryBehavior` `#selector`, `#method` & `#options` protected
 
 ## wicket-jquery-ui
