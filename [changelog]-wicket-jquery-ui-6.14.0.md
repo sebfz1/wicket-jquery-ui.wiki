@@ -14,7 +14,7 @@
 * `e84bcbd` Updated bootstrap-wysiwyg.js
 
 ## wicket-kendo-ui
-* `370e155` Added `MultiSelect`
+* `370e155` Added `MultiSelect` - **experimental** implementation subject to change
 * `3f26dd8` Added `IChoiceRenderer`
 * `3f26dd8` Renamed `ComboBoxRenderer` to `ChoiceRenderer` - **API BREAK**
 * `c378f86` DataTable: Added `CSVDataExporter`
