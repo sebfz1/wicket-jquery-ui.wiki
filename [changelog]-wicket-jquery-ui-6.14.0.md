@@ -15,8 +15,8 @@
 
 ## wicket-kendo-ui
 * `370e155` Added `MultiSelect`
+* `3f26dd8` Added `IChoiceRenderer`
+* `3f26dd8` Renamed `ComboBoxRenderer` to `ChoiceRenderer` - **API BREAK**
 * `c378f86` DataTable: Added `CSVDataExporter`
 * `c293626` DataTable: Added `DatePropertyColumn`; fixes #71
 * `5ea3762` DataTableBehavior: modified constructors, takes list of `IColumn`
-* `3f26dd8` Added `IChoiceRenderer`
-* `3f26dd8` Renamed `ComboBoxRenderer` to `ChoiceRenderer` - **API BREAK**
