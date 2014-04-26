@@ -6,8 +6,9 @@
 
 ## wicket-jquery-ui-core
 * `7911fa4` Updated `Options#asString`, handling null; fixes #92
+* `47573b6` Options: renamed `#fromList` to `#fromArray`
 * `47573b6` JQueryAbstractBehavior#$(): removed `jQuery({ ... });`, delegated to `#toString()` - **WARNING** it is recommended to check your overrides and remove the `jQuery({})` statement of you are calling `#toString()`
-* `47573b6` Marked JQueryAbstractBehavior#toString() non-final
+* `47573b6` Marked `JQueryAbstractBehavior#toString()` non-final
 
 ## wicket-jquery-ui
 * `706fc50` MessageDialog(s): added ctors with `List<DialogButton>`; fixes #100
@@ -16,6 +17,9 @@
 * `e3bdb31` Added `ITabsListener#isCreateEventEnabled()`
 * `e3bdb31` Added `ITabsListener#isActivateEventEnabled()`
 * `eb8c047` Added `IAccordionListener#isCreateEventEnabled()`; fixes #90
+* `6752cec` Selectable: removed deprecated `#getSelectedItems()`, use `#getModelObject()` instead - **API BREAK** be sure to not have PropertyModel on `selectedItems`
+* `df5d777` Selectable: added #getModel() 	
+* `66eb67d` AbstractSlider: renamed `#init()` to `initialize()`
 
 ## wicket-jquery-ui-plugins
 * `f4c9a33` SfMenu: Added pageparameter to ctors
