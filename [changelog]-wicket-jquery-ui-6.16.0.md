@@ -10,8 +10,8 @@
 ## wicket-jquery-ui
 * Added `AbstractDialog#isEscapeCloseEventEnabled()`; fixes #105
 * `Menu`: there is a display issue in sub-menu items, depending on the theme used (http://bugs.jqueryui.com/ticket/10162)
-* `MenuBehavior`: no need <a/> tags in menu-items anymore
-* `AutoCompleteTextField`: no need <a/> tags to be returned by `IJQueryTemplate#getText()`
+* `MenuBehavior`: no need `a` tags in menu-items anymore
+* `AutoCompleteTextField`: no need `a` tags to be returned by `IJQueryTemplate#getText()`
 
 ## wicket-kendo-ui
 * `Menu`: updated ctor's argument with `List<? extends IMenuItem>`
