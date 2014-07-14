@@ -82,6 +82,7 @@
 * Removed Editor - please upgrade to 6.x
 * Renamed *com.googlecode.wicket.jquery.ui.kendo* to *com.googlecode.wicket.kendo.ui*
 * Renamed `ComboBoxRenderer` to `ChoiceRenderer` - **API BREAK**
+
 #### Button / AjaxButton
 * Fixed `ButtonBehavior` (wrong extends)
 * New implementation using `kendoButton` method
