@@ -12,7 +12,7 @@
 * `LabelPanel`: Update ctor with generic '?' (instead of String)
 
 #### IJQueryWidget 
-* Added `onBeforeRender(JQueryBehavior)` and `onConfigure(JQueryBehavior)` - **(*) see important note bellow**
+* Added `onBeforeRender(JQueryBehavior)` and `onConfigure(JQueryBehavior)` - **(*) see important note below**
 
 #### Options
 * Marked `Options#set` as final
@@ -91,7 +91,8 @@
 * New implementation using `kendoButton` method
 
 
-## * Important Note: #onBeforeRender(JQueryBehavior) and #onConfigure(JQueryBehavior)
+## (*) Important Note
+### #onBeforeRender(JQueryBehavior) and #onConfigure(JQueryBehavior)
 `IJQueryWidget` has now 2 new methods: `onBeforeRender(JQueryBehavior)` and `onConfigure(JQueryBehavior)`.  
 The impact is significant if you did things like this in a `JQueryBehavior`:
 
