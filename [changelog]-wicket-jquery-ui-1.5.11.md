@@ -11,7 +11,7 @@
 * `JQueryAbstractBehavior#$()`: removed `jQuery({ ... });`, delegated to `#toString()` - **WARNING** it is recommended to check your overrides and remove the `jQuery({})` statement if you are calling `#toString()`
 * `LabelPanel`: Update ctor with generic '?' (instead of String)
 
-### Options
+#### Options
 * Marked `Options#set` as final
 * Renamed `Options#fromList` to `Options#fromArray`
 * Updated `Options#asString`, handling null; fixes #92
@@ -23,35 +23,35 @@
 * Added `PositionBehavior`
 * Renamed `FormButtonAjaxBehavior` to `ButtonAjaxPostBehavior`
 
-### Dialog
+#### Dialog
 * Added `DialogButton#match`
 * Added `AbstractDialog#isEscapeCloseEventEnabled()`; fixes #105
 * `MessageDialog`: added ctors with `List<DialogButton>`; fixes #100
 * `#close` method is invoked prior to component evaluation (while using `target#add`); fixes #88
 * **Warning** Removed `DialogButton#equals` for String comparison - **API Break (functional)**
 
-### Wizard
+#### Wizard
 * Added `AbstractWizard#refresh(AjaxRequestTarget)`; fixes #93 - **API BREAK** this may replace calls to `#onConfigure(AjaxRequestTarget)`
 * Marked `AbstractWizard#init(IWizardModel)` as final
 
-### TabbedPanel
+#### TabbedPanel
 * Added `ITabsListener#isCreateEventEnabled()`
 * Added `ITabsListener#isActivateEventEnabled()`
 
-### AccordionPanel
+#### AccordionPanel
 * Added `IAccordionListener#isCreateEventEnabled()`; fixes #90
 * Added `IAccordionListener#isActivateEventEnabled()`; fixes #90
 
-### Menu
+#### Menu
 * There is a display issue in sub-menu items, depending on the theme used (http://bugs.jqueryui.com/ticket/10162)
 * `Menu`: updated ctor's argument with `List<? extends IMenuItem>`
 * `MenuBehavior`: no need `a` tags in menu-items anymore
 * `UrlMenuItem`: updated ctor's argument `url` as `CharSequence`
 
-### AutoCompleteTextField
+#### AutoCompleteTextField
 * `AutoCompleteTextField`: no need `a` tags to be returned by `IJQueryTemplate#getText()`
 
-### Slider
+#### Slider
 * Renamed `AbstractSlider#init()` to `AbstractSlider#initialize()`
 
 
@@ -67,9 +67,9 @@
 
 
 ## wicket-jquery-ui-plugins
-### RangeDatePicker
+#### RangeDatePicker
 * Updated `DateRange#today` (0:00:00 to 23:59:59)
-* triggering on `onRangeChange` event (instead of `onChange`) - **API Break (functional)**
+* Triggering on `onRangeChange` event (instead of `onChange`) - **API Break (functional)**
 * Dates are now UTC based, JSON is timezone agnostic - **API Break (functional)**
 
 
@@ -82,6 +82,6 @@
 * Removed Editor - please upgrade to 6.x
 * Renamed *com.googlecode.wicket.jquery.ui.kendo* to *com.googlecode.wicket.kendo.ui*
 * Renamed `ComboBoxRenderer` to `ChoiceRenderer` - **API BREAK**
-### Button / AjaxButton
+#### Button / AjaxButton
 * Fixed `ButtonBehavior` (wrong extends)
 * New implementation using `kendoButton` method
