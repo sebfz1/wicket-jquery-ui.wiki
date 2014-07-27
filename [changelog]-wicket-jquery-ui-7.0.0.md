@@ -1,3 +1,5 @@
+*List of changes since 6.16.0*
+
 ## libraries version
 * Upgraded to Wicket 7.0.0(-SNAPSHOT)
 * jQuery UI 1.11.0
