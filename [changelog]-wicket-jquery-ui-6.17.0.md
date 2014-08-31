@@ -11,7 +11,7 @@ This is a change I wanted to do since a long time for libraries to be properly i
 
 **This induce a serious - and silent - API Break**
 * Users calling `JQueryBehavior` directly  (ie: `this.add(new JQueryBehavior("#tabs", "tabs"));`) should now call `JQueryUIBehavior`
-* Users having implemented their own jQuery *UI* behaviors should make sure their behaviors extends `JQueryUIBehavior` instead of `JQueryAbstractBehavior` or `JQueryBehavior`
+* Users having implemented their own jQuery **UI** behaviors should make sure their behaviors extends `JQueryUIBehavior` instead of `JQueryAbstractBehavior` or `JQueryBehavior`
 
 
 ## important note: XxxLibrarySettings
