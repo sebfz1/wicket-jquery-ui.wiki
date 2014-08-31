@@ -39,7 +39,7 @@ The way of customizing `ResourceReference(s)` has changed, please read <a href="
 
 ## wicket-jquery-ui-themes
 wicket-jquery-ui now supplies all default jQuery UI themes through add-ons.  
-To use a default theme, just add the of your choice dependency in your pom.xml, ie:
+To use a default theme, just add the dependency of your choice dependency in your pom.xml, ie:
 
 ```xml
 <dependency>
