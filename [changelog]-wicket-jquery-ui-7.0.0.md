@@ -1,7 +1,7 @@
 *List of changes since 6.16.0*
 
 ## libraries version
-* Upgraded to Wicket 7.0.0(-SNAPSHOT)
+* Upgraded to Wicket 7.0.0(-M3)
 * jQuery UI 1.11.0
 * Kendo UI Core 2014.1.416 (ASFv2)
 * fullcalendar-1.6.4

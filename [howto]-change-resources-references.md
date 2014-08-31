@@ -1,3 +1,6 @@
+*This how-to is related to versions <= 6.16.0*  
+*Please read <a href="https://github.com/sebfz1/wicket-jquery-ui/wiki/%5Bhowto%5D-change-resource-references">https://github.com/sebfz1/wicket-jquery-ui/wiki/[howto]-change-resource-references</a> for versions >= 6.17.0* 
+
 #### Customize Kendo UI Resource References
 
 ```java
