@@ -7,7 +7,7 @@
 
 
 ## important note: JQueryAbstractBehavior, JQueryBehavior & JQueryUIBehavior (new) 
-jQuery backing library has moved from `wicket-jquery-ui-core` to `wicket-jquery-ui`.  
+jQuery UI backing library has moved from `wicket-jquery-ui-core` to `wicket-jquery-ui`.  
 This is a change I wanted to do since a long time for libraries to be properly isolated.  
 
 **This induce a serious - and silent - API Break**
