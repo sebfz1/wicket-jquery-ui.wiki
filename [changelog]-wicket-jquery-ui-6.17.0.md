@@ -3,6 +3,7 @@
 ## libraries version
 * Upgraded to Wicket 6.17.0
 * Upgraded to jQuery UI 1.11.1
+* Upgraded to Kendo UI 2014.2.716
 
 
 ## important note: JQueryAbstractBehavior, JQueryBehavior & JQueryUIBehavior (new) 
