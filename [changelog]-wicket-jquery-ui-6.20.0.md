@@ -7,8 +7,8 @@
 * Kendo UI 2015.1.318 (upgrade)
 
 ## global
-* New artifact: wicket-kendo-ui-culture, including all culture files
-* Widget behaviors: Make all METHOD constants public
+* New artifact: `wicket-kendo-ui-culture`, including all culture files
+* Widget behaviors: Make all `METHOD` constants public
 * Renamed all `#newOnXxxBehavior` to `#newOnXxxAjaxBehavior(IJQueryAjaxAware)` - **API BREAK** 
 
 ## wicket-jquery-ui-core
@@ -55,6 +55,6 @@
 * SchedulerEvent: added `#toJSON()`; #116
 * SchedulerEvent: added visible flag; #116
 * WindowButton: ctors now take a first argument: name - **API BREAK**
-* WindowButton: LBL_XXX are now IModel, for L10N purpose - **API BREAK**
-* WindowButton: `#match()` now checks names, not labels (ie LBL_xxx), to better support of L10N - **API BREAK**
+* WindowButton: LBL_XXX are now `IModel`, for L10N purpose - **API BREAK**
+* WindowButton: `#match()` now check names, not labels (ie LBL_xxx), to better support of L10N - **API BREAK**
 
