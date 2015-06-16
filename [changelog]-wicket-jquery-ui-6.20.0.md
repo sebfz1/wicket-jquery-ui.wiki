@@ -94,7 +94,7 @@ _Both constructors below have been temporary marked as deprecated to highlight t
 
 ##### Check
 * Added `Check`
-* Added `Label` (for `Check`)
+* Added `Check#Label`
 
 ##### Console
 * Inverted args to keep consistency with the rest of the API in `AbstractConsole#log(AjaxRequestTarget, Serializable, boolean)` - **API BREAK**
