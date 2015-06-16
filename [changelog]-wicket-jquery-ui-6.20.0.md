@@ -31,7 +31,6 @@
 
 ##### Button
 * Moved `button.Button.ButtonBehavior` to `button.ButtonBehavior` - **API BREAK**
-* `DialogButton`: all ctors now takes a first argument: 'name' - **API BREAK**
 
 ##### Dialog
 * `AbstractDialog`: LBL_XXX are now `IModel` - **API BREAK**
@@ -44,6 +43,7 @@
 * Updated `InputDialog#form` with `#wantSubmitOnParentFormSubmit` to `false`
 * Deprecated `InputDialog#getLabel()`, useless
 * Deprecated `InputDialog#setLabel()`, useless
+* `DialogButton`: all ctors now takes a first argument: 'name' - **API BREAK**
 
 **SILENT API BREAK - please update by adding `name` or use `Model`:**  
 _Both constructors below have been temporary marked as deprecated to highlight the change of meaning_  
