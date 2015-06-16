@@ -30,7 +30,7 @@
 * Added `AccordionPanel#refresh()`; fixes #112
 
 ##### Button
-* Moved `ButtonBehavior` from `button.Button` to `button` package - **API BREAK**
+* Moved `button.Button.ButtonBehavior` to `button.ButtonBehavior` - **API BREAK**
 * `DialogButton`: all ctors now takes a first argument: 'name' - **API BREAK**
 
 ##### Dialog
