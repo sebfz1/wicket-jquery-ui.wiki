@@ -39,7 +39,7 @@ public class MyApplication extends WebApplication
 		super.init();
 
 		JQueryUILibrarySettings settings = JQueryUILibrarySettings.get();
-		settings.setJavaScriptReference(new JavaScriptResourceReference(...)); // if you want to change the js version	
+		settings.setJavaScriptReference(new JQueryPluginResourceReference(...)); // if you want to change the js version	
 		settings.setStyleSheetReference(new CssResourceReference(MyApplication.class, "jquery-ui.custom.min.css"));
 	}
 }
@@ -73,7 +73,7 @@ public class MyApplication extends WebApplication
 		/* ... */
 
 		KendoUILibrarySettings settings = KendoUILibrarySettings.get();
-		settings.setJavaScriptReference(new JavaScriptResourceReference(...)); // if you want to change the js version
+		settings.setJavaScriptReference(new JQueryPluginResourceReference(...)); // if you want to change the js version
 		settings.setCommonStyleSheetReference(new CssResourceReference(MyApplication.class, "kendo.common.min.css"));
 		settings.setThemeStyleSheetReference(new CssResourceReference(MyApplication.class, "kendo.custom.min.css"));
 	}
@@ -93,7 +93,7 @@ public class MyApplication extends WebApplication
 
 		ConsoleLibrarySettings settings = ConsoleLibrarySettings.get();
 		settings.setStyleSheetReference(new CssResourceReference(...));
-		settings.setJavaScriptReference(new JavaScriptResourceReference(...));	
+		settings.setJavaScriptReference(new JQueryPluginResourceReference(...));	
 	}
 }
 ```
@@ -127,8 +127,8 @@ public class MyApplication extends WebApplication
 
 		CalendarLibrarySettings settings = CalendarLibrarySettings.get();
 		settings.setStyleSheetReference(new CssResourceReference(...));
- 		settings.setJavaScriptReference(new JavaScriptResourceReference(...));
-		settings.setGCalJavaScriptReference(new JavaScriptResourceReference(...));
+ 		settings.setJavaScriptReference(new JQueryPluginResourceReference(...));
+		settings.setGCalJavaScriptReference(new JQueryPluginResourceReference(...));
 	}
 }
 ```
@@ -146,7 +146,7 @@ public class MyApplication extends WebApplication
 
 		EmoticonsLibrarySettings settings = EmoticonsLibrarySettings.get();
 		settings.setStyleSheetReference(new CssResourceReference(...));
-		settings.setJavaScriptReference(new JavaScriptResourceReference(...));	
+		settings.setJavaScriptReference(new JQueryPluginResourceReference(...));	
 	}
 }
 ```
@@ -164,7 +164,7 @@ public class MyApplication extends WebApplication
 
 		FixedHeaderTableLibrarySettings settings = FixedHeaderTableLibrarySettings.get();
 		settings.setStyleSheetReference(new CssResourceReference(...));
-		settings.setJavaScriptReference(new JavaScriptResourceReference(...));	
+		settings.setJavaScriptReference(new JQueryPluginResourceReference(...));	
 	}
 }
 ```
@@ -197,7 +197,7 @@ public class MyApplication extends WebApplication
 		super.init();
 
 		JQueryLibrarySettings settings = new JQueryLibrarySettings();
-		settings.setJQueryGlobalizeReference(new JavaScriptResourceReference(/* ... */));
+		settings.setJQueryGlobalizeReference(new JQueryPluginResourceReference(/* ... */));
 
 		this.setJavaScriptLibrarySettings(settings);
 	}
