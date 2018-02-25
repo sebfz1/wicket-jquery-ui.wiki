@@ -11,9 +11,9 @@ Affected Artifacts:
 
 A security issue as been discovered in the WYSIWYG editor that allows an attacker to submit arbitrary JS code to WYSIWYG editor.  
 All users are recommended to upgrade to the latest version (`6.29.0`, `7.10.1`, `8.0.0-M9.1`)  
-The issue has been identified in Apache OpenMeeting by Sahil Dhar (Security Innovation Inc)  
 The issue was fixed in `6.28.1`, `7.9.2`, `8.0.0-M8.1`
 
+The issue has been identified in Apache OpenMeeting by Sahil Dhar (Security Innovation Inc)  
 http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-15719
 
 ##### Apache OpenMeeting Security Page  
